@@ -27,8 +27,9 @@ Power BI Desktop, Power Query, DAX
 - Uber Pay is the most used payment type, about 62%.
 - Top pickup zone: Brooklyn Zone 012. Top drop-off zone: Queens Zone 254.
 
-## Screenshots
-![Overview](powerbi/dashboard_screenshots/overview.png)
-![Time](powerbi/dashboard_screenshots/time.png)
-![Vehicle](powerbi/dashboard_screenshots/vehicle.png)
-![Location](powerbi/dashboard_screenshots/location.png)
+## Screenshots 
+<img width="1567" height="775" alt="overview" src="https://github.com/user-attachments/assets/dbf0eaae-8470-4d86-84a3-faa0b2a19bbb" />
+<img width="1550" height="763" alt="time" src="https://github.com/user-attachments/assets/d6f01a47-6ac3-4545-82ed-3be231016aef" />
+<img width="1547" height="777" alt="vehicle" src="https://github.com/user-attachments/assets/804fbf25-aea2-49de-bc89-63ea3439f514" />
+<img width="1563" height="776" alt="location" src="https://github.com/user-attachments/assets/2e81637d-aeb4-4bd3-a708-25cbaa5e6574" />
+
