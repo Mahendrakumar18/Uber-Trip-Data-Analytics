@@ -1,40 +1,34 @@
-# Uber Trip Data Analytics: Revenue, Booking Trends and Trip Efficiency
+# Uber Trip Data Analytics
 
-> Practice project on **synthetic data**. Not affiliated with Uber, and not real Uber results.
+A four-page Power BI dashboard analysing 100,000 Uber trips for June 2024.
 
-## Business problem
-A ride-booking operator wants to know when and where demand is highest, which vehicle types bring in most value, and how long and far trips are.
-
-## Objectives
-Track bookings, booking value, distance and trip time; compare time periods, vehicles, payment methods and locations.
-
-## Dataset
-June 2024, 100,000 generated trips and 265 zones with invented names. See `data/README.md`.
+**Note:** The data is synthetic (artificially generated). The findings do not describe real Uber operations.
 
 ## Tools
-Excel, Python (pandas, NumPy), SQL (SQLite), Power BI (Power Query, DAX).
+Power BI Desktop, Power Query, DAX
 
-## Workflow
-1. Validate with `python/data_validation.py`.
-2. Clean in Power Query (`powerquery/`, `documentation/data_cleaning.md`).
-3. Model as a star schema (`documentation/data_model.md`).
-4. Measures (`documentation/dax_measures.md`).
-5. Five pages: Overview, Time, Vehicle and Revenue, Location, Trip Details (`documentation/dashboard_guide.md`).
+## Dashboard pages
+- **Overview:** six key figures, plus booking value and bookings by vehicle
+- **Time:** bookings by hour and day, plus an hour-by-day heatmap
+- **Vehicle:** average booking value by vehicle and bookings by payment type
+- **Location:** top 5 pickup and drop-off zones
 
-## Headline results (synthetic)
-| Bookings | Booking value | Distance | Avg trip time (1 to 180 min) |
-|---|---|---|---|
-| 100,000 | 1,184,665.12 USD | 304,003.51 mi | 18.19 min |
+## Key figures
+- Total bookings: 100,000
+- Total booking value: $1,184,665.12
+- Average booking value: $11.85
+- Average trip distance: 3.04 miles
+- Average trip time: 18.19 minutes (trips of 1 to 180 minutes)
 
-Key findings and recommendations: `documentation/business_insights.md`.
+## Findings
+- Demand peaks at 18:00, with a smaller peak at 8:00.
+- Saturday has the most bookings (June 2024 has five Saturdays).
+- UberX has the most bookings, about 40,000.
+- Uber Pay is the most used payment type, about 62%.
+- Top pickup zone: Brooklyn Zone 012. Top drop-off zone: Queens Zone 254.
 
 ## Screenshots
-To be added from `powerbi/dashboard_screenshots/`.
-
-## How to use
-```
-pip install -r requirements.txt
-python python/data_validation.py data/Uber_Trip_Details_Synthetic.xlsx data/Location_Table_Synthetic.xlsx
-python python/load_to_sqlite.py
-```
-Open `uber.db` in DB Browser for SQLite and run `sql/analysis_queries.sql`. For Power BI, set the `pTripFile` and `pLocationFile` parameters to the files in `data/`.
+![Overview](powerbi/dashboard_screenshots/overview.png)
+![Time](powerbi/dashboard_screenshots/time.png)
+![Vehicle](powerbi/dashboard_screenshots/vehicle.png)
+![Location](powerbi/dashboard_screenshots/location.png)
