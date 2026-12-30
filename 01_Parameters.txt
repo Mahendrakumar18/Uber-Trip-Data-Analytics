@@ -1,0 +1,8 @@
+Create TWO parameters (Home > Manage parameters > New parameter), both of type Text.
+
+pTripFile       full path of the trip details Excel file, whatever its name
+pLocationFile   full path of the location table Excel file, whatever its name
+
+To get a path: in File Explorer, Shift + right-click the file > Copy as path.
+Paste it into Current value and DELETE the quotation marks at both ends.
+Example: C:\Users\you\Downloads\Uber Trip Details.xlsx

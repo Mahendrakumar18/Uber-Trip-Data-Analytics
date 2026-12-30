@@ -1,0 +1,8 @@
+my_notes/
+*.db
+__pycache__/
+*.pbit
+.pbi/
+~$*
+.DS_Store
+Thumbs.db
